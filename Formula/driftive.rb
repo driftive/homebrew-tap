@@ -1,8 +1,8 @@
 class Driftive < Formula
   desc "Driftive detects state drifts in Terragrunt projects"
   homepage "https://github.com/driftive/driftive"
-  url "https://github.com/driftive/driftive/archive/refs/tags/v0.34.0.tar.gz"
-  sha256 "23789ad98bc14f86d5c764842e46b89050b6fc09af79f6b1574303cae315e72b"
+  url "https://github.com/driftive/driftive/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "f129b0054f9c3998ae98a97f616486faa46f1f0a34d82cee025aab2a05e0d80e"
   license "MIT"
   head "https://github.com/driftive/driftive.git", branch: "main"
   
